@@ -42,6 +42,6 @@ public class PresensiStaff implements Action{
     }
 
     public String toString() {
-        return "Tanggal: " + getTanggal() + ", Status: " + getStatus() + ", Jam: " + getJam();
+        return "Tanggal: " + getTanggal() + "\nStatus: " + getStatus() + "\nJam: " + getJam();
     }
 }

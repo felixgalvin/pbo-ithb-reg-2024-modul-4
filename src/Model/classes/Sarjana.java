@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class Sarjana extends Mahasiswa{
     private ArrayList<MatkulAmbil> mataKuliah;
 
-    public Sarjana(String nama, String alamat, String TTL, String telepon, int NIM, String jurusan, ArrayList<MatkulAmbil> mataKuliah) { 
+    public Sarjana(String nama, String alamat, String TTL, String telepon, String NIM, String jurusan, ArrayList<MatkulAmbil> mataKuliah) { 
         super(nama, alamat, TTL, telepon, NIM, jurusan);
         this.mataKuliah = mataKuliah;
     }
@@ -20,6 +20,10 @@ public class Sarjana extends Mahasiswa{
     
     @Override
     public String toString() {
-        return super.toString() + ", List Matakuliah: " + getMataKuliah();
+        String str ="";
+        for (MatkulAmbil matkul : mataKuliah) {
+            str += matkul.toString();
+        }
+        return super.toString() + "\nList Matakuliah: " + str;
     }
 }

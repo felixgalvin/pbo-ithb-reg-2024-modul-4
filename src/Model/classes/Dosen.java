@@ -2,11 +2,11 @@ package Model.classes;
 
 import java.util.ArrayList;
 
-abstract class Dosen extends Staff{
+abstract public class Dosen extends Staff{
     private String dapartemen;
     private ArrayList<MatkulAjar> listMatkul;
 
-    public Dosen(String nama, String alamat, String TTL, String telepon, int NIK, String dapartemen, ArrayList<MatkulAjar> listMatkul) {
+    public Dosen(String nama, String alamat, String TTL, String telepon, String NIK, String dapartemen, ArrayList<MatkulAjar> listMatkul) {
         super(nama, alamat, TTL, telepon, NIK);
         this.dapartemen = dapartemen;
         this.listMatkul = listMatkul;
@@ -30,6 +30,10 @@ abstract class Dosen extends Staff{
 
     @Override
     public String toString() {
-        return super.toString() + ", Dapartemen: " + getDapartemen() + ", List Matakuliah: " + getListMatkul();
+        String str ="";
+        for (MatkulAjar matkul : listMatkul) {
+            str += matkul.toString();
+        }
+        return super.toString() + "\nDapartemen: " + getDapartemen() + "\nList Matakuliah: " + str;
     }
 }

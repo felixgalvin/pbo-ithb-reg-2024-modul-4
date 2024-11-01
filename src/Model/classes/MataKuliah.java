@@ -38,6 +38,6 @@ public class MataKuliah implements Action{
     }
 
     public String toString() {
-        return "Kode: " + getKode() + ", SKS: " + getSKS() + ", Nama: " + getNama();
+        return "\nKode: " + getKode() + "\nSKS: " + getSKS() + "\nNama: " + getNama();
     }
 }

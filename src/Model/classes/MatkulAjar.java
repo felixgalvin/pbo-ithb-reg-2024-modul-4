@@ -30,6 +30,10 @@ public class MatkulAjar implements Action{
     }
 
     public String toString() {
-        return "Matakuliah: " + getMataKuliah() + ", Presensi Staff: " + getPresensiStaff();
+        String str ="";
+        for (PresensiStaff presensiStaffs : presensiStaff) {
+            str += presensiStaffs.toString();
+        }
+        return "\nMatakuliah: " + getMataKuliah() + "\nPresensi Staff: " + str;
     }
 }

@@ -48,6 +48,6 @@ public abstract class User implements Action{
 
     @Override
     public String toString() {
-        return "Nama: " + getName() + ", Alamat: " + getAlamat() + ", TTL: " + getTTL() + ", Telepon: " + getTelepon();
+        return "Nama: " + getName() + "\nAlamat: " + getAlamat() + "\nTTL: " + getTTL() + "\nTelepon: " + getTelepon();
     }
 }

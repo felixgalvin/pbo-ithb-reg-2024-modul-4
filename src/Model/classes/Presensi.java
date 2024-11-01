@@ -30,6 +30,6 @@ public class Presensi implements Action{
     }
 
     public String toString() {
-        return "Tanggal : " + getTanggal() + ", Status: " + getStatus();
+        return "Tanggal : " + getTanggal() + "\nStatus: " + getStatus();
     }
 }

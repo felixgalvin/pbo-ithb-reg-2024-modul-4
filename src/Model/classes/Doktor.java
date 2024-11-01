@@ -6,7 +6,7 @@ public class Doktor extends Mahasiswa{
     private int nilaiS2;
     private int nilaiS3;
 
-    public Doktor(String nama, String alamat, String TTL, String telepon, int NIM, String jurusan, String judulTesis, int nilaiS1, int nilaiS2, int nilaiS3) {
+    public Doktor(String nama, String alamat, String TTL, String telepon, String NIM, String jurusan, String judulTesis, int nilaiS1, int nilaiS2, int nilaiS3) {
         super(nama, alamat, TTL, telepon, NIM, jurusan);
         this.judulTesis = judulTesis;
         this.nilaiS1 = nilaiS1;
@@ -48,6 +48,6 @@ public class Doktor extends Mahasiswa{
 
     @Override
     public String toString() {
-        return super.toString() + ", Judul Tesis: " + getJudulTesis() + ", Nilai 1: " + getNilaiS1() + ", Nilai 2: " + getNilaiS2() + ", Nilai 3: " + getNilaiS3();
+        return super.toString() + "\nJudul Tesis: " + getJudulTesis() + "\nNilai 1: " + getNilaiS1() + "\nNilai 2: " + getNilaiS2() + "\nNilai 3: " + getNilaiS3();
     }
 }

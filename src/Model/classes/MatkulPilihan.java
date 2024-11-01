@@ -17,6 +17,6 @@ public class MatkulPilihan extends MataKuliah {
     }
 
     public String toString() {
-        return super.toString() + ", Jumlah minimum: " + getJumlahMinimum();
+        return super.toString() + "\nJumlah minimum: " + getJumlahMinimum();
     }
 }

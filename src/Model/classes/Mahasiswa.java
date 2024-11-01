@@ -1,20 +1,20 @@
 package Model.classes;
 
-abstract class Mahasiswa extends User {
-    private int NIM;
+abstract public class Mahasiswa extends User {
+    private String NIM;
     private String jurusan;
 
-    public Mahasiswa(String nama, String alamat, String TTL, String telepon, int NIM, String jurusan) {
+    public Mahasiswa(String nama, String alamat, String TTL, String telepon, String NIM, String jurusan) {
         super(nama, alamat, TTL, telepon);
         this.NIM = NIM;
         this.jurusan = jurusan;
     }
 
-    public int getNIM() {
+    public String getNIM() {
         return NIM;
     }
 
-    public void setNIM(int NIM) {
+    public void setNIM(String NIM) {
         this.NIM = NIM;
     }
 
@@ -28,6 +28,6 @@ abstract class Mahasiswa extends User {
 
     @Override
     public String toString() {
-        return super.toString() + ", NIM: " + getNIM() + ", Jurusan: " + getJurusan();
+        return super.toString() + "\nNIM: " + getNIM() + "\nJurusan: " + getJurusan();
     }
 }

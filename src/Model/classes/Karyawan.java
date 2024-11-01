@@ -6,7 +6,7 @@ public class Karyawan extends Staff{
     private int salary;
     private ArrayList<PresensiStaff> listPresensiStaff;
 
-    public Karyawan(String nama, String alamat, String TTL, String telepon, int NIK, int salary, ArrayList<PresensiStaff> listPresensiStaff) {
+    public Karyawan(String nama, String alamat, String TTL, String telepon, String NIK, int salary, ArrayList<PresensiStaff> listPresensiStaff) {
         super(nama, alamat, TTL, telepon, NIK);
         this.salary = salary;
         this.listPresensiStaff = listPresensiStaff;
@@ -30,6 +30,10 @@ public class Karyawan extends Staff{
     
     @Override
     public String toString() {
-        return super.toString() + ", Salary: " + getSalary() + ", List Presensi Staff: " + getListPresensiStaff();
+        String str ="";
+        for (PresensiStaff presensiStaff : listPresensiStaff) {
+            str += presensiStaff.toString();
+        }
+        return super.toString() + "\nSalary: " + getSalary() + ", List Presensi Staff: " + str;
     }
 }

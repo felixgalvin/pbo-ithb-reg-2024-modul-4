@@ -60,6 +60,10 @@ public class MatkulAmbil implements Action{
     }
 
     public String toString() {
-        return "Matakuliah: " + getMataKuliah() + ", Presensi: " + getPresensi() + ", N1: " + getN1() + ", N2: " + getN2() + ", N3: " + getN3();
+        String str ="";
+        for (Presensi presensis : presensi) {
+            str += presensis.toString();
+        }
+        return "\nMatakuliah: " + getMataKuliah() + "\nPresensi: " + str + "\nN1: " + getN1() + "\nN2: " + getN2() + "\nN3: " + getN3();
     }
 }

@@ -6,7 +6,7 @@ public class Magister extends Mahasiswa{
     private ArrayList<MatkulAmbil> mataKuliah;
     private String judulTesis;
 
-    public Magister(String nama, String alamat, String TTL, String telepon, int NIM, String jurusan, ArrayList<MatkulAmbil> mataKuliah, String judulTesis) {
+    public Magister(String nama, String alamat, String TTL, String telepon, String NIM, String jurusan, ArrayList<MatkulAmbil> mataKuliah, String judulTesis) {
         super(nama, alamat, TTL, telepon, NIM, jurusan);
         this.mataKuliah = mataKuliah;
         this.judulTesis = judulTesis;
@@ -30,6 +30,10 @@ public class Magister extends Mahasiswa{
 
     @Override
     public String toString() {
-        return super.toString() + ", List Matakuliah: " + getMataKuliah() + ", Judul Tesis: " + getJudulTesis();
+        String str ="";
+        for (MatkulAmbil matkul : mataKuliah) {
+            str += matkul.toString();
+        }
+        return super.toString() + "\nList Matakuliah: " + str + "\nJudul Tesis: " + getJudulTesis();
     }
 }

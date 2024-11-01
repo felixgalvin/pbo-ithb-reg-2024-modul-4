@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class DosenHonorer extends Dosen{
     private int honorPerSKS;
 
-    public DosenHonorer(String nama, String alamat, String TTL, String telepon, int NIK, String dapartemen, ArrayList<MatkulAjar> listMatkul, int honorPerSKS) {
+    public DosenHonorer(String nama, String alamat, String TTL, String telepon, String NIK, String dapartemen, ArrayList<MatkulAjar> listMatkul, int honorPerSKS) {
         super(nama, alamat, TTL, telepon, NIK, dapartemen, listMatkul);
         this.honorPerSKS = honorPerSKS;
     }
@@ -20,6 +20,6 @@ public class DosenHonorer extends Dosen{
 
     @Override
     public String toString() {
-        return super.toString() + ", Gaji per SKS: " + getHonorPerSKS();
+        return super.toString() + "\nGaji per SKS: " + getHonorPerSKS();
     }
 }
